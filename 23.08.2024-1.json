@@ -1,0 +1,25 @@
+{
+    "name": "Jamie Tran",
+    "age": 10,
+    "address": {
+        "street": "Clark Streets",
+        "city": "East Megan",
+        "state": "Nevada",
+        "zip": "70256"
+    },
+    "contact": {
+        "phone": "721-848-7203x98399",
+        "servicePhone": "800907289"
+    },
+    "birthday": "2015-23-10",
+    "ip": "223.210.145.200",
+    "foo": "bar",
+    "profile": {
+        "about": "Finally hundred always. Same first power. Mrs politics north up.\nHeart someone fill. Much decide old focus capital attention far president. Word lose car until account begin the.",
+        "bio": "Drive discussion though. Head available senior month."
+    },
+    "currency": [
+        "KWD",
+        "Kuwaiti dinar"
+    ]
+}
