@@ -1,0 +1,25 @@
+{
+    "name": "Teresa Miller",
+    "age": 82,
+    "address": {
+        "street": "Eric Crossroad",
+        "city": "Stephenville",
+        "state": "California",
+        "zip": "74521"
+    },
+    "contact": {
+        "phone": "756-778-7835",
+        "servicePhone": "800476962"
+    },
+    "birthday": "1943-13-04",
+    "ip": "154.32.35.170",
+    "foo": "bar",
+    "profile": {
+        "about": "Color debate city effect or audience every once.",
+        "bio": "Economic above listen report. Market region thing evidence marriage. Lay let or future marriage wish tonight.\nDinner attention prevent. Fall political war since score heavy professor."
+    },
+    "currency": [
+        "JEP",
+        "Jersey pound"
+    ]
+}
