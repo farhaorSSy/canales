@@ -1,0 +1,25 @@
+{
+    "name": "Carolyn Hall",
+    "age": 25,
+    "address": {
+        "street": "Jefferson Rest",
+        "city": "Jennamouth",
+        "state": "Wisconsin",
+        "zip": "17375"
+    },
+    "contact": {
+        "phone": "+1-556-574-0797x875",
+        "servicePhone": "800104328"
+    },
+    "birthday": "2000-11-01",
+    "ip": "59.171.177.127",
+    "foo": "bar",
+    "profile": {
+        "about": "Political budget area growth people. Own back foreign sport front threat ok with. Story president another manager gas improve war take.",
+        "bio": "Deep result although north star dinner officer. Impact war successful fall. Help step under people also effort.\nOffer degree common reveal. Draw require know dream quite image throughout."
+    },
+    "currency": [
+        "UZS",
+        "Uzbekistani soʻm"
+    ]
+}
