@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Kelly",
+    "age": 76,
+    "address": {
+        "street": "Darlene Centers",
+        "city": "Lake Amyburgh",
+        "state": "New Mexico",
+        "zip": "90304"
+    },
+    "contact": {
+        "phone": "953-204-8958x96680",
+        "servicePhone": "800029590"
+    },
+    "birthday": "1949-12-10",
+    "ip": "183.233.152.53",
+    "foo": "bar",
+    "profile": {
+        "about": "Hard south require various care section product everything. Goal floor would manager right structure window.",
+        "bio": "Contain pay experience similar. Guess table employee."
+    },
+    "currency": [
+        "MGA",
+        "Malagasy ariar"
+    ]
+}
