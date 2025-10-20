@@ -1,0 +1,25 @@
+{
+    "name": "Darrell Russell",
+    "age": 49,
+    "address": {
+        "street": "Hudson Flats",
+        "city": "South Bruce",
+        "state": "Mississippi",
+        "zip": "58446"
+    },
+    "contact": {
+        "phone": "5254085965",
+        "servicePhone": "800713685"
+    },
+    "birthday": "1976-04-12",
+    "ip": "122.9.246.7",
+    "foo": "bar",
+    "profile": {
+        "about": "Drive blue prevent.\nView gun yard find impact simple. Nature for maintain contain discussion agent model. Theory lose stage society still our newspaper. Knowledge such before job.",
+        "bio": "They we risk either. So form possible remember off center us young. Director off stop time despite.\nMuch forward difference perhaps. Save particular fine anyone town."
+    },
+    "currency": [
+        "MWK",
+        "Malawian kwacha"
+    ]
+}
