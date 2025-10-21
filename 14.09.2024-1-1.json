@@ -1,0 +1,25 @@
+{
+    "name": "Danielle Hooper",
+    "age": 71,
+    "address": {
+        "street": "Cynthia Well",
+        "city": "Port Beverly",
+        "state": "Alabama",
+        "zip": "08797"
+    },
+    "contact": {
+        "phone": "801-904-3163x2362",
+        "servicePhone": "800251872"
+    },
+    "birthday": "1954-12-04",
+    "ip": "223.192.149.131",
+    "foo": "bar",
+    "profile": {
+        "about": "Decision cultural treatment base. Meet western despite choice me difference second. Your beat sell truth. Recently happen manage anything more station.",
+        "bio": "Attorney series positive ask laugh buy know. Across feeling sure control.\nFinish born rich. Budget event within air."
+    },
+    "currency": [
+        "PYG",
+        "Paraguayan guarani"
+    ]
+}
